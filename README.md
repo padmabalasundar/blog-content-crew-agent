@@ -390,11 +390,7 @@ can be composed into a repeatable application workflow.
 
 **Padmavathy Balasundararaj**
 
-AI and automation project portfolio.
-
-This project was developed as part of hands-on learning and
-implementation of AI agents, CrewAI, workflow orchestration, and
-Streamlit-based applications.
+AI and automation project demonstrating a CrewAI-based multi-agent workflow for research, content creation, and SEO optimization.
 
 ## Disclaimer
 
