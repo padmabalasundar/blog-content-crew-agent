@@ -5,20 +5,26 @@ def create_research_task(agent, topic):
 
     return Task(
         description=f"""
-        Research the latest information and trending developments
-        related to this blog topic:
+            Research the CURRENT and LATEST trends related to this blog topic:
 
-        {topic}
+            {topic}
 
-        Find:
-        - Current trends
-        - Important recent developments
-        - Relevant facts
-        - Useful statistics where available
-        - Key points that would make the topic interesting
+            Focus primarily on information from 2026 and the most recent
+            available sources.
 
-        Provide a concise research summary for the writer.
-        """,
+            Find:
+            - Current 2026 trends
+            - Recent developments
+            - Recent statistics
+            - New technologies or announcements
+            - Current market or industry changes
+            - Topics currently attracting attention
+
+            Do not present old information as a current trend.
+            Clearly distinguish historical context from current developments.
+
+            Provide a concise research summary for the writer.
+            """,
         expected_output=(
             "A concise research summary containing current trends, "
             "important facts, and relevant insights."
